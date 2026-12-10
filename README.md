@@ -1,4 +1,4 @@
-https://doi.org/10.5281/zenodo.25018641
+https://doi.org/10.5281/zenodo.25068539
 # Riemann Coalescent Model (Lean 4 Formalization - v9)
 
 This repository contains the formal verification in **Lean 4 (v4.8.0)** of the **Coalescent Symplectic Reduction Model** for the Riemann Hypothesis.
