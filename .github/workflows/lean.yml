@@ -16,6 +16,9 @@ jobs:
       - name: Setup Lean 4
         uses: leanprover/lean-action@v1
 
+      - name: Generate Manifest
+        run: lake update
+
       - name: Get Mathlib Cache
         run: lake exe cache get || true
 
