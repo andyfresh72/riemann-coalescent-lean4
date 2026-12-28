@@ -8,9 +8,13 @@ noncomputable section
 /-!
 # Coalescent Peano Cohomology & Number Theory (Lean 4 Formalization - v2.0)
 ## Foundational Module: From Discrete Peano Monads to Cohomological Phase Resonance
+
+The Number Entity is formalized not as an isolated Peano atom, but as the
+indivisible unity of a Discrete Boundary (Act Trace A) and a Continuous Horizon
+(Possibility Capacity Π) bound by symplectic phase action A · Π = ζ₀² > 0.
 -/
 
-/-- The Coalescent Number entity as a dipolar phase state (Act A, Horizon Π) -/
+/-- The Coalescent Number entity as a dipolar phase state (Discrete Act A, Continuous Horizon Π) -/
 structure CoalescentNumber where
   actTrace : ℝ
   horizonCapacity : ℝ
